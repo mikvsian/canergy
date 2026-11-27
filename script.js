@@ -247,6 +247,9 @@ async function init3DCan(canvasId, glbUrl) {
             targetRotX = Math.max(-0.48, Math.min(0.48, targetRotX + velX));
             velY *= 0.94;
             velX *= 0.90;
+
+        
+
         }
         rotY += (targetRotY - rotY) * 0.10;
         rotX += (targetRotX - rotX) * 0.10;
@@ -256,7 +259,7 @@ async function init3DCan(canvasId, glbUrl) {
         gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
 
         const isMobile = window.innerWidth <= 768;
-        const camZ = isMobile ? -4.3 : -3.5;
+        const camZ = isMobile ? -5.2 : -4.3;
         const scale = isMobile ? baseScale * 0.9 : baseScale;
         const viewMat = new Float32Array([1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, camZ, 1]);
 
