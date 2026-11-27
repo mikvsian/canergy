@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CANERGY — New Formula 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Фиксированная верхняя плашка -->
+    <header class="navbar">
+        <nav class="nav-links">
+            <a href="#about">about</a>
+            <a href="#support" id="support-btn">support</a>
+            <a href="#shop">shop</a>
+        </nav>
+
+        <a href="#hero" class="logo-link" title="Наверх">
+            <img src="logo1.png" alt="Canergy Logo" class="logo-img">
+        </a>
+
+        <div class="nav-tagline">NEW FORMULA 2026</div>
+    </header>
+
+    <!-- Заглушка для Support -->
+    <div id="support-toast" class="support-toast">none</div>
+
+
+    <main>
+        <!-- ЭКРАН 1: HERO -->
+        <section id="hero" class="screen screen-1">
+            <img src="canalfa.png" alt="Canergy Can" class="hero-can">
+        </section>
+
+        <!-- ЭКРАН 2: ABOUT + 3D БАНКА -->
+        <section id="about" class="screen screen-2">
+            <div class="about-left reveal-block">
+                <div class="blue-highlight-box">
+                    <h1>CLEAN ENERGY.<br>ZERO SUGAR.</h1>
+                </div>
+                <ul class="specs-list">
+                    <li>0g – SUGAR</li>
+                    <li>200mg – NATURAL CAFFEINE</li>
+                    <li>10 kcal – PER CAN</li>
+                    <li>B6 + B12 – VITAMIN COMPLEX</li>
+                </ul>
+            </div>
+
+            <div class="about-right">
+                <div class="model-wrapper">
+                    <canvas id="can-3d-canvas"></canvas>
+                </div>
+                <p class="rotate-hint">Drag to rotate 360º</p>
+            </div>
+        </section>
+
+        <!-- ЭКРАН 3: SHOP / ВКУСЫ -->
+        <section id="shop" class="screen screen-3">
+            <!-- Колонка 1: Solar Mango -->
+            <div class="flavor-col">
+                <img src="orangecan.png" alt="Solar Mango" class="flavor-can glow-orange">
+                <div class="flavor-info">
+                    <h2>SOLAR <span class="accent-orange">MANGO</span></h2>
+                    <p>Tropical mango<br>&amp; passionfruit punch</p>
+                </div>
+            </div>
+
+            <!-- Колонка 2: Arctic Cyan -->
+            <div class="flavor-col">
+                <img src="bluecan.png" alt="Arctic Cyan" class="flavor-can glow-cyan">
+                <div class="flavor-info">
+                    <h2>ARCTIC <span class="accent-cyan">CYAN</span></h2>
+                    <p>Crisp glacier mint<br>&amp; electric lime</p>
+                </div>
+            </div>
+
+            <!-- Колонка 3: Neon Berry -->
+            <div class="flavor-col">
+                <img src="purplecan.png" alt="Neon Berry" class="flavor-can glow-purple">
+                <div class="flavor-info">
+                    <h2>NEON <span class="accent-purple">BERRY</span></h2>
+                    <p>Wild dark berries<br>&amp; guarana kick</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
