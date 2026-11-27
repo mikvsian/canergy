@@ -578,6 +578,16 @@ img {
     user-select: none;
     -webkit-user-select: none;
 }
+    /* Ставим 3 банки со вкусами на 3-м экране ровно вертикально */
+    .flavor-col:nth-child(1) .flavor-can {
+        transform: rotate(-12deg);
+    }
+    .flavor-col:nth-child(2) .flavor-can {
+        transform: rotate(0deg);
+    }
+    .flavor-col:nth-child(3) .flavor-can {
+        transform: rotate(12deg);
+    }
 
 
 }
